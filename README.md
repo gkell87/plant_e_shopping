@@ -1,1 +1,0 @@
-# plant_e_shopping
